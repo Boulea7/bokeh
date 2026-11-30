@@ -113,6 +113,7 @@ __all__ = (
     'Direction',
     'FlowMode',
     'FontStyle',
+    'GeometryFamily',
     'HAlign',
     'HatchPattern',
     'HatchPatternAbbreviation',
@@ -397,6 +398,10 @@ FlowMode = _string_enumeration(FlowModeType)
 type FontStyleType = Literal["normal", "italic", "bold", "bold italic"]
 #: Specify the font style for rendering text.
 FontStyle = _string_enumeration(FontStyleType)
+
+type GeometryFamilyType = Literal["point", "line", "polygon"]
+#: Geometry families, each including its single and multipart forms.
+GeometryFamily = _string_enumeration(GeometryFamilyType)
 
 type HatchPatternType = Literal[
     "blank",
