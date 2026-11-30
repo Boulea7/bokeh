@@ -903,4 +903,4 @@ class GlyphAPI:
     ) -> GlyphRenderer[glyphs.Scatter]: ...
 
 
-_MARKER_SHORTCUTS: dict[str, str]
+MARKER_SHORTCUTS: dict[str, str]

@@ -753,13 +753,13 @@ Examples:
         '''
         marker_type = kwargs.pop("marker", "circle")
 
-        if isinstance(marker_type, str) and marker_type in _MARKER_SHORTCUTS:
-            marker_type = _MARKER_SHORTCUTS[marker_type]
+        if isinstance(marker_type, str) and marker_type in MARKER_SHORTCUTS:
+            marker_type = MARKER_SHORTCUTS[marker_type]
 
         return self._scatter(*args, marker=marker_type, **kwargs)
 
 
-_MARKER_SHORTCUTS = {
+MARKER_SHORTCUTS = {
     "*"  : "asterisk",
     "+"  : "cross",
     "o"  : "circle",
